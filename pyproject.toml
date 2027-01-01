@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "pyfakefs", "ruff>=0.16"]
+dev = ["pytest", "pyfakefs", "ruff>=0.17.8"]
 
 [project.scripts]
 soit="satellite_overpass_identification_tool:main"
